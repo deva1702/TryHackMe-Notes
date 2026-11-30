@@ -22,8 +22,11 @@ Personal notes, methodology, and takeaways from completed TryHackMe rooms. *(No 
 
 | Difficulty | Room | Notes |
 | :--- | :--- | :--- |
+| Easy | Cryptography Concepts | [View Notes](./Walkthrough/Purple/Easy/Cryptography-Concepts/README.md) |
 | Easy | Inside a Computer System | [View Notes](./Walkthrough/Purple/Easy/Inside-A-Computer-System/README.md) |
 | Easy | Intro to LAN | [View Notes](./Walkthrough/Purple/Easy/Intro-To-LAN/README.md) |
+| Easy | Introductory Networking | [View Notes](./Walkthrough/Purple/Easy/Introductory-Networking/README.md) |
+| Easy | The CIA Triad | [View Notes](./Walkthrough/Purple/Easy/The-CIA-Triad/README.md) |
 | Easy | What is Networking? | [View Notes](./Walkthrough/Purple/Easy/What-Is-Networking/README.md) |
 
 ### Red
