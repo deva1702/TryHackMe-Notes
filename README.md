@@ -9,6 +9,7 @@ Personal notes, methodology, and takeaways from completed TryHackMe rooms. *(No 
 | Difficulty | Room | Notes |
 | :--- | :--- | :--- |
 | Easy | Introduction to SIEM | [View Notes](./Walkthrough/Blue/Easy/Introduction-To-SIEM/README.md) |
+| Easy | SOC Fundamentals | [View Notes](./Walkthrough/Blue/Easy/SOC-Fundamentals/README.md) |
 
 ### General
 
@@ -17,6 +18,7 @@ Personal notes, methodology, and takeaways from completed TryHackMe rooms. *(No 
 | Easy | Careers in Cyber | [View Notes](./Walkthrough/General/Easy/Careers-In-Cyber/README.md) |
 | Easy | Defensive Security Intro | [View Notes](./Walkthrough/General/Easy/Defensive-Security-Intro/README.md) |
 | Easy | OWASP Top 10 2025: IAAA Failures | [View Notes](./Walkthrough/General/Easy/OWASP-Top-10-2025-IAAA-Failures/README.md) |
+| Easy | Search Skills | [View Notes](./Walkthrough/General/Easy/Search-Skills/README.md) |
 
 ### Purple
 
@@ -34,6 +36,7 @@ Personal notes, methodology, and takeaways from completed TryHackMe rooms. *(No 
 | Difficulty | Room | Notes |
 | :--- | :--- | :--- |
 | Easy | Introduction to OWASP ZAP | [View Notes](./Walkthrough/Red/Easy/Introduction-To-OWASP-ZAP/README.md) |
+| Easy | Red Team Fundamentals | [View Notes](./Walkthrough/Red/Easy/Red-Team-Fundamentals/README.md) |
 
 ## Challenges
 
